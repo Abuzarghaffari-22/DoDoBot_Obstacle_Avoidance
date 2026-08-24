@@ -1,14 +1,13 @@
+# Obstacle Avoidance — ROS2 Task 4
+
 Real-time obstacle detection and avoidance using a trained YOLO11 model and a phone camera (DroidCam). The robot detects objects, estimates how far they are, and decides whether to move forward or stop and turn.
 
-## Demo
+## 🎥 Demo & Real-Time Visualization
 
-**| SAFE — object far away | |**
-|---|---|
-| [**safe**](/<img width="865" height="568" alt="Screenshot from 2026-08-24 18-30-51" src="https://github.com/user-attachments/assets/08a69773-8cee-4d00-9ff2-b33436e35b6a" />)
-
-**| UNSAFE — object too close | |**
-| [**unsafe**](/<img width="908" height="563" alt="Screenshot from 2026-08-24 18-29-43" src="https://github.com/user-attachments/assets/0fc3a2ff-bf4c-42d1-97cc-2c21fd095a4a" />) |
-
+| 🟢 **SAFE State** (Distance > 2.0m) | 🔴 **UNSAFE State** (Distance ≤ 2.0m) |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/08a69773-8cee-4d00-9ff2-b33436e35b6a" width="100%" alt="SAFE State - Object Far Away" /> | <img src="https://github.com/user-attachments/assets/0fc3a2ff-bf4c-42d1-97cc-2c21fd095a4a" width="100%" alt="UNSAFE State - Object Too Close" /> |
+| **Detection:** Object at safe distance<br>**Bounding Box:** Green<br>**Robot Action:** Move Forward | **Detection:** Object in hazard threshold<br>**Bounding Box:** Red<br>**Robot Action:** Stop & Turn |
 
 ## How it works
 
