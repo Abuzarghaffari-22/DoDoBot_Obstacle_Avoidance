@@ -5,9 +5,12 @@ Real-time obstacle detection and avoidance using a trained YOLO11 model and a ph
 ## Demo
 
 | SAFE — object far away | UNSAFE — object too close |
+
+| SAFE — object far away | UNSAFE — object too close |
 |---|---|
-| ![safe](<img width="1033" height="683" alt="Screenshot from 2026-08-24 18-30-51" src="https://github.com/user-attachments/assets/9ce374f2-4dfc-4b66-bf30-3d5855df9ce6" />) 
-| ![unsafe](<img width="1282" height="725" alt="Screenshot from 2026-08-24 18-29-43" src="https://github.com/user-attachments/assets/0c92f196-305b-4e18-bd41-27b7258266eb" />) |
+| ![safe](docs/<img width="1033" height="683" alt="Screenshot from 2026-08-24 18-30-51" src="https://github.com/user-attachments/assets/aea9de2b-02b9-462f-a942-3e607546ccb3" />) 
+| ![unsafe](docs/<img width="1282" height="725" alt="Screenshot from 2026-08-24 18-29-43" src="https://github.com/user-attachments/assets/1b22c0df-9e3d-4d7a-81b2-da3220714354" />) |
+
 
 ## How it works
 
