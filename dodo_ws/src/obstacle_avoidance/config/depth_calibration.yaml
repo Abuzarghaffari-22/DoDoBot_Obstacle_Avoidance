@@ -1,0 +1,4 @@
+calib_a: 1.0
+calib_b: 0.0
+model_id: uncalibrated
+num_points: 0

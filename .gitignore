@@ -1,0 +1,21 @@
+# ROS2 build artifacts
+dodo_ws/build/
+dodo_ws/install/
+dodo_ws/log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Models (large binary files - store with Git LFS or separately)
+*.pt
+*.onnx
+
+# Training results
+dodo_ws/training_results/
+
+# OS
+.DS_Store
+Thumbs.db

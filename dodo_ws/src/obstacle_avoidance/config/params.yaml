@@ -1,0 +1,45 @@
+camera_node:
+  ros__parameters:
+    camera_source: "droidcam"
+    webcam_index: 0
+    droidcam_url: "http://<phone-ip>:4747/video"
+    frame_width: 1280
+    frame_height: 720
+    fps: 15.0
+
+
+yolo_node:
+  ros__parameters:
+    model_path: "models/best.pt"
+    confidence_threshold: 0.25
+    device: "cpu"
+
+depth_estimation_node:
+  ros__parameters:
+    model_id: "depth-anything/Depth-Anything-V2-Small-hf"
+    use_gpu: false
+    process_every_n_frames: 2
+
+distance_node:
+  ros__parameters:
+    calibration_path: "config/depth_calibration.yaml"
+    distance_method: "bbox_area"
+    safety_threshold_m: 2.00
+    frame_width: 1280
+    frame_height: 720
+    fusion_rate_hz: 10.0
+
+safety_zone_node:
+  ros__parameters:
+    safety_threshold_m: 2.00
+    frame_width: 1280
+
+robot_controller_node:
+  ros__parameters:
+    linear_speed: 0.15
+    angular_speed: 0.5
+
+visualization_node:
+  ros__parameters:
+    show_window: true
+    safety_threshold_m: 2.00

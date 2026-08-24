@@ -1,0 +1,10 @@
+object_heights:
+  person: 1.65
+  chair: 0.85
+  table: 0.75
+  bag: 0.35
+  tray: 0.30
+  plate: 0.05
+  cup: 0.12
+  bottle: 0.25
+  default: 0.50
