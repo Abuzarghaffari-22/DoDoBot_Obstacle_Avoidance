@@ -1,4 +1,4 @@
-# Obstacle Avoidance — ROS2 Task 4
+# Obstacle Avoidance — ROS2 
 
 Real-time obstacle detection and avoidance using a trained YOLO11 model and a phone camera (DroidCam). The robot detects objects, estimates how far they are, and decides whether to move forward or stop and turn.
 
