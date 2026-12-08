@@ -14,7 +14,7 @@ Project period: 27 August 2026 – 2 September 2026.
 
 <img width="1384" height="232" alt="Screenshot from 8 December 2026" src="https://github.com/user-attachments/assets/2a96d990-4a17-4658-b3a2-5a3a9f52e8ba" />
 
-
+<img width="842" height="702" alt="Screenshot From 2026-12-08 18-17-07" src="https://github.com/user-attachments/assets/952d058c-9f89-484e-bf15-d89efa9cd6b3" />
 
 The distances shown on screen are estimates, not measurements.
 
