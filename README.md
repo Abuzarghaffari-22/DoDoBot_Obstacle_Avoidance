@@ -1,4 +1,4 @@
-# Obstacle Avoidance — ROS2 
+<img width="916" height="707" alt="Screenshot from 2026-07-24 18-20-42" src="https://github.com/user-attachments/assets/09e4ea92-4419-4843-8d2d-0dc53dfb0b99" /># Obstacle Avoidance — ROS2 
 
 Real-time obstacle detection and avoidance using a trained YOLO11 model and a phone camera (DroidCam). The robot detects objects, estimates how far they are, and decides whether to move forward or stop and turn.
 
@@ -8,6 +8,9 @@ Real-time obstacle detection and avoidance using a trained YOLO11 model and a ph
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/08a69773-8cee-4d00-9ff2-b33436e35b6a" width="100%" alt="SAFE State - Object Far Away" /> | <img src="https://github.com/user-attachments/assets/0fc3a2ff-bf4c-42d1-97cc-2c21fd095a4a" width="100%" alt="UNSAFE State - Object Too Close" /> |
 | **Detection:** Object at safe distance<br>**Bounding Box:** Green<br>**Robot Action:** Move Forward | **Detection:** Object in hazard threshold<br>**Bounding Box:** Red<br>**Robot Action:** Stop & Turn |
+
+<img width="1384" height="232" alt="Screenshot From 2026-12-08 18-16-19" src="https://github.com/user-attachments/assets/2a96d990-4a17-4658-b3a2-5a3a9f52e8ba" />
+<img width="842" height="702" alt="Screenshot From 2026-12-08 18-17-07" src="https://github.com/user-attachments/assets/0bae5614-8bdc-48fe-bf02-d283991358e3" />
 
 ## How it works
 
