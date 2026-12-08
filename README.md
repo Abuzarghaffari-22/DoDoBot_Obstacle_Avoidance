@@ -8,15 +8,13 @@ Project period: 27 August 2026 – 2 September 2026.
 
 ## Demonstration
 
-<img width="916" height="707" alt="DoDo Bot running" src="https://github.com/user-attachments/assets/09e4ea92-4419-4843-8d2d-0cb50d095a4b" />
-
 | SAFE: estimate above the threshold, green box, move forward | UNSAFE: estimate at or below the threshold, red box, stop and turn |
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/08a69773-8cee-4d00-9ff2-b33436e35b6a" width="100%" alt="SAFE state" /> | <img src="https://github.com/user-attachments/assets/0fc3a2ff-bf4c-42d1-97cc-2c21fd095a4a" width="100%" alt="UNSAFE state" /> |
 
 <img width="1384" height="232" alt="Screenshot from 8 December 2026" src="https://github.com/user-attachments/assets/2a96d990-4a17-4658-b3a2-5a3a9f52e8ba" />
 
-<img width="842" height="702" alt="Screenshot from 8 December 2026" src="https://github.com/user-attachments/assets/0bae5614-8bdc-48fe-bf02-d283992358e3" />
+
 
 The distances shown on screen are estimates, not measurements.
 
